@@ -48,7 +48,7 @@ class Aditya:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🩸 <a href="https://github.com/ath4trva/RheolNet">RheolNet</a></h4>
+      <h4>🩸 <a href="https://github.com/Adiitya71/RheolNet">RheolNet</a></h4>
       Physics-informed neural network for non-Newtonian blood flow from CT scans.<br/><br/>
       <b>Role:</b> data lead, 4-member team<br/>
       <b>Built:</b> 8 pipeline modules<br/><br/>
@@ -57,7 +57,7 @@ class Aditya:
       <img src="https://img.shields.io/badge/PINN-6366F1?style=flat-square" alt="PINN" />
     </td>
     <td width="50%" valign="top">
-      <h4>🕵️ <a href="https://github.com/Harshvoidmain/Triple_Stream_Deepfake_Detection">Triple-Stream Deepfake Detection</a></h4>
+      <h4>🕵️ <a href="https://github.com/Adiitya71/Triple_Stream_Deepfake_Detection">Triple-Stream Deepfake Detection</a></h4>
       Spatial ViT + temporal Transformer + frequency CNN, fused into one classifier and served with Grad-CAM heatmaps.<br/><br/>
       <b>Result:</b> 0.9362 held-out AUC<br/>
       <b>Data:</b> FaceForensics++, Celeb-DF v2, DFD<br/><br/>
