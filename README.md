@@ -121,6 +121,14 @@ class Aditya:
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adiitya71/Adiitya71/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adiitya71/Adiitya71/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Adiitya71/Adiitya71/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adiitya71&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
