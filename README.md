@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Adiitya71">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Data+Engineering+%C2%B7+ML+Platform;Physics-informed+neural+networks+%E2%86%92+RheolNet;Deepfake+detection+%C2%B7+0.9362+held-out+AUC;Open+to+Data+Engineer+%2F+ML+Platform+roles" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Data+Engineering+%C2%B7+ML+Platform;Shipped+CampusPulse+%E2%86%92+an+MCP+App;Physics-informed+neural+networks+%E2%86%92+RheolNet;Deepfake+detection+%C2%B7+0.9362+held-out+AUC;Open+to+Data+Engineer+%2F+ML+Platform+roles" alt="Typing intro" />
   </a>
 </p>
 
@@ -86,7 +86,17 @@ class Aditya:
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4>🌦️ <a href="https://github.com/Adiitya71/campuspulse-mcp">CampusPulse</a></h4>
+      Weather-aware campus event manager built as an MCP App: MCP server, interactive in-chat views and an LLM host with a live protocol inspector.<br/><br/>
+      <b>Built:</b> 7 tools · 4 resources · 3 <code>ui://</code> views · stdio + HTTP<br/>
+      <b>Quality:</b> 119 tests · Lighthouse 100 · role-based auth<br/><br/>
+      <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" alt="MCP" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+    </td>
+    <td width="50%" valign="top">
       <h4>📡 Agent Observability</h4>
       LLMOps platform: tracing, monitoring and evaluation for AI agents in production.
     </td>
